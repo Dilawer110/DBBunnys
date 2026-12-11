@@ -1,20 +1,13 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# DBBunnys
 
-# Run and deploy your AI Studio app
+## Current project state
 
-This contains everything you need to run your app locally.
+This repository is an incomplete Google AI Studio/Vite app shell. The checked-in `index.html` loads `/src/main.tsx`, but the current root listing does not include the referenced `src/` files or a `package.json`.
 
-View your app in AI Studio: https://ai.studio/apps/0ab1e5d5-4852-45e9-87fc-b155efb2884f
+## Progress so far
 
-## Run Locally
+- Repository and HTML entry page are present
+- App metadata and lockfile are present
+- Application source and runnable package scripts are not present in the current default-branch files
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Restore the missing source and package manifest, or add the initial application implementation, before attempting to run the project.
